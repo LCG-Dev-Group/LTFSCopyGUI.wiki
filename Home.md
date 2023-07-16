@@ -1,1 +1,1 @@
-Welcome ot LTFS Copy GUI Wiki!
+Welcome to the LTFS Copy GUI Wiki!
