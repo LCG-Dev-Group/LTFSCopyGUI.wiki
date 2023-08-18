@@ -10,7 +10,7 @@ Here is a list of technical documents available for reference.
 
 LTO6 Related Docs [Live](https://docs.oracle.com/cd/E38452_01/index.html) [Archive](https://web.archive.org/web/2/https://docs.oracle.com/cd/E38452_01/index.html)
 
-LTO5 Related Docs [Live](https://docs.oracle.com/cd/E19190-01/index.html) [Archive](https://web.archive.org/web/20230716015541/https://docs.oracle.com/cd/E19190-01/index.html)
+LTO1-5 Related Docs [Live](https://docs.oracle.com/cd/E19190-01/index.html) [Archive](https://web.archive.org/web/20230716015541/https://docs.oracle.com/cd/E19190-01/index.html)
 
 ## Vendor Docs LTFS
 
