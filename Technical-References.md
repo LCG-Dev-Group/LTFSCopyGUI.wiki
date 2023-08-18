@@ -12,6 +12,8 @@ LTO6 Related Docs [Live](https://docs.oracle.com/cd/E38452_01/index.html) [Archi
 
 LTO1-5 Related Docs [Live](https://docs.oracle.com/cd/E19190-01/index.html) [Archive](https://web.archive.org/web/20230716015541/https://docs.oracle.com/cd/E19190-01/index.html)
 
+LTO5-9 Related Docs [Live](https://www.ibm.com/support/pages/node/6490249) [Archive](https://web.archive.org/web/20230716015541/https://www.ibm.com/support/pages/node/6490249)
+
 ## Vendor Docs LTFS
 
 - IBM [Live](https://www.lto.org/linear-tape-file-system/)
