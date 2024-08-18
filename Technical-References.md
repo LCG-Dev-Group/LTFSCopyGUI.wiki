@@ -1,6 +1,6 @@
 Here is a list of technical documents available for reference.
 
-## Software Refrances
+## Software References
 
 [Linear Tape File System (LTFS) Format Specification](https://www.snia.org/tech_activities/standards/curr_standards/ltfs) - SNIA (Storage Networking Industry Association)
 
